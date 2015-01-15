@@ -27,3 +27,11 @@ This GUI is dedicated to XRD data treatement issued from linear or point detecto
 ## Profile extraction (Qx, Qz):
 
 ![Qx-Qz extraction](http://i174.photobucket.com/albums/w116/duongbaotra/MCA%20GUI/ProfileQxQz.png)
+
+# Tutorials are here:
+
+[https://www.youtube.com/watch?v=QkzVZmbDjEI](https://www.youtube.com/watch?v=QkzVZmbDjEI)
+
+[https://www.youtube.com/watch?v=HMqqElqqywA](https://www.youtube.com/watch?v=HMqqElqqywA)
+
+Sorry for my annotation in French!
