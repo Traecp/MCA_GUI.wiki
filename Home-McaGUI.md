@@ -9,3 +9,7 @@ This GUI is dedicated to XRD data treatement issued from linear or point detecto
 * Thickness fringes analysis
 
 * Fast Fourier transform of 1D Q profile
+
+* Export high resolution image for publication
+
+### For the moment this software can handle data issued by Vantec detector from ESRF (MCA data), PANalytical data, Bruker D8 data (LynxEyes detector). Any contribution for a larger supported detector types is welcome.
