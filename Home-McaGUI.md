@@ -15,3 +15,15 @@ This GUI is dedicated to XRD data treatement issued from linear or point detecto
 * Export high resolution image for publication
 
 ### For the moment this software can handle data issued by Vantec detector from ESRF (MCA data), PANalytical data, Bruker D8 data (LynxEyes detector). Any contribution for a larger supported detector types is welcome.
+
+## Example of Thickness fringes analysis:
+
+![Thickness fringes analysis](http://i174.photobucket.com/albums/w116/duongbaotra/MCA%20GUI/McaGUI-ROI.png)
+
+## X-Ray Reflectivity measured from PANalytical instrument (xrdml data):
+
+![PANalytical XRR](http://i174.photobucket.com/albums/w116/duongbaotra/MCA%20GUI/XRR_PANalytical.png)
+
+## Profile extraction (Qx, Qz):
+
+![Qx-Qz extraction](http://i174.photobucket.com/albums/w116/duongbaotra/MCA%20GUI/ProfileQxQz.png)
