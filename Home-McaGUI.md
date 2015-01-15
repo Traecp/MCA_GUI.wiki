@@ -8,6 +8,8 @@ This GUI is dedicated to XRD data treatement issued from linear or point detecto
 
 * Thickness fringes analysis
 
+* Integration on a region of interest or profile extraction in any arbitrary direction
+
 * Fast Fourier transform of 1D Q profile
 
 * Export high resolution image for publication
